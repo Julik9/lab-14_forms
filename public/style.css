@@ -1,0 +1,70 @@
+form {
+  max-width: 300px;
+  margin: 20px auto;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+label {
+  display: block;
+  margin: 8px 0 3px;
+}
+input[type="text"],
+input[type="email"] {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 10px;
+}
+button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #0056b3;
+}
+.error {
+  color: red;
+}
+.result-page {
+  background: #eef1f6;
+  font-family: Arial, sans-serif;
+}
+.card {
+  max-width: 360px;
+  margin: 60px auto;
+  padding: 20px 24px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.card h2 {
+  margin-top: 0;
+  color: #2c4a7c;
+}
+.msg {
+  padding: 10px 14px;
+  border-radius: 5px;
+  margin: 12px 0;
+  font-size: 14px;
+}
+ul.msg {
+  padding-left: 30px;
+}
+.msg.error {
+  background: #fdeaea;
+  border: 1px solid #f5c2c2;
+  color: #b3261e;
+}
+.msg.success {
+  background: #e6f4ea;
+  border: 1px solid #b7dfc2;
+  color: #1e6b34;
+}
+.card a {
+  color: #3b82f6;
+  font-size: 14px;
+  text-decoration: none;
+}
